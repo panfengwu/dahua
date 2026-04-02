@@ -1,0 +1,17 @@
+[project]
+name = "mock-stream-source"
+version = "0.1.0"
+description = "Local RTSP / PS mock stream source for integration testing"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "GitHub Copilot" }
+]
+dependencies = []
+
+[project.scripts]
+mock-stream-source = "mock_stream_source:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
